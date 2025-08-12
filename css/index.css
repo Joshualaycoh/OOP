@@ -1,0 +1,59 @@
+body {
+    height: 100vh;
+    background-color: azure;
+}
+
+.container {
+    width: 400px;
+    margin:100px auto;
+}
+
+.container form {
+    background-color: blanchedalmond;
+    height: fit-content;
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.container form input {
+    height: 50px;
+    outline: none;
+    border: none;
+    padding-left: 20px;
+    font-size: 20px;
+}
+.container form button {
+    height: 50px;
+    background-color: aqua;
+    outline: none;
+    border: none;
+        font-size: 20px;
+        
+}
+
+.container form select {
+    height: 50px;
+    outline: none;
+    border: none;
+    padding-left: 20px;
+        font-size: 20px;
+        color: rgb(53, 51, 51);
+}
+.container form select option {
+    height: 50px;
+    outline: none;
+    border: none;
+    padding-left: 20px;
+        font-size: 20px;
+        color: rgb(53, 51, 51);
+}
+
+h3 {
+    text-align: center;
+    font-family: sans-serif;
+    color: rgb(110, 79, 79);
+    font-size: larger;
+}
